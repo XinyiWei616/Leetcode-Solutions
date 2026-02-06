@@ -1,0 +1,1 @@
+use two ptrs, one is used to explore the one satisfy conditions, the other is used to store the element in-place.
